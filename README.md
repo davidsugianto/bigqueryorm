@@ -14,12 +14,10 @@ bigqueryorm/
 ├── orm.go             # Main ORM interface and CRUD operations
 ├── example.go         # Example models and usage patterns
 ├── db_test.go         # Unit tests
-├── main.go            # Demo application
 ├── go.mod             # Go module dependencies
 ├── go.sum             # Dependency checksums
 ├── Makefile           # Build and development commands
-├── README.md          # Comprehensive documentation
-├── PROJECT_SUMMARY.md # This file
+├── README.md          # README documentation
 └── cmd/
     └── demo/
         └── main.go    # Demo application
