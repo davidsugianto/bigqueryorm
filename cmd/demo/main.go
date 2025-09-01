@@ -134,4 +134,3 @@ func main() {
 	fmt.Println("export BIGQUERY_DATASET_ID='your-dataset-id'")
 	fmt.Println("export BIGQUERY_LOCATION='US' (optional, defaults to US)")
 }
-
